@@ -1,0 +1,14 @@
+{
+  "name": "lost-and-found-citywide-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "type": "module",
+  "scripts": {"dev": "vercel dev", "build": "npm --prefix client run build"},
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "hono": "^4.6.16",
+    "mongodb": "^6.10.0"
+  },
+  "devDependencies": {"vite": "^5.4.11", "@vitejs/plugin-react": "^4.3.4"}
+}
